@@ -1,0 +1,110 @@
+{
+  "kar@gmail.com": [
+    {
+      "input_text": "Hello. Good morning. Im feeling bad. Im not in mood",
+      "prediction": "PTSD",
+      "probability": "0.752",
+      "model_name": "Super Learner",
+      "features": {
+        "utt_count": 4.0,
+        "utt_len_mean": 3.25,
+        "utt_len_std": 0.82915619758885,
+        "vader_compound_mean": -0.004599999999999993,
+        "tb_polarity_mean": 2.7755575615628914e-17,
+        "prop_pos": 0.25,
+        "prop_neg": 0.25,
+        "prop_neu": 0.5
+      },
+      "overall_sentiment": {
+        "label": "Neutral",
+        "pos": 0.25,
+        "neg": 0.25,
+        "neu": 0.5,
+        "vader_compound_mean": -0.004599999999999993,
+        "tb_polarity_mean": 2.7755575615628914e-17
+      },
+      "id": 1,
+      "timestamp": "2025-12-08 21:23:38"
+    }
+  ],
+  "likhithajn2004@gmail.com": [
+    {
+      "input_text": "Hello. Good morning. How's the weather? Can you hear me okay? Sometimes I have trouble sleeping and I worry about things. I get a bit anxious in crowded places but I manage okay. I've been having some stressful dreams lately. Work has been challenging but I'm trying to stay positive. I think talking about things helps me feel better.",
+      "prediction": "No PTSD",
+      "probability": "0.197",
+      "model_name": "Super Learner",
+      "features": {
+        "utt_count": 4.0,
+        "utt_len_mean": 11.0,
+        "utt_len_std": 1.5811388300841898,
+        "vader_compound_mean": 0.36672499999999997,
+        "tb_polarity_mean": 0.17215909090909093,
+        "prop_pos": 0.75,
+        "prop_neg": 0.25,
+        "prop_neu": 0.0
+      },
+      "overall_sentiment": {
+        "label": "Positive",
+        "pos": 0.75,
+        "neg": 0.25,
+        "neu": 0.0,
+        "vader_compound_mean": 0.36672499999999997,
+        "tb_polarity_mean": 0.17215909090909093
+      },
+      "id": 1,
+      "timestamp": "2026-01-08 13:13:39"
+    },
+    {
+      "input_text": "Hi. Yes, I can hear you. Let's start. I have nightmares almost every night and can't stop thinking about what happened. I feel constantly on edge and jumpy. I avoid places that remind me of the incident. I feel numb and detached from everyone around me. Sleep is impossible and I wake up in cold sweats. The memories keep flooding back and I can't make them stop.",
+      "prediction": "PTSD",
+      "probability": "0.832",
+      "model_name": "Super Learner",
+      "features": {
+        "utt_count": 4.0,
+        "utt_len_mean": 11.0,
+        "utt_len_std": 1.224744871391589,
+        "vader_compound_mean": -0.12822499999999998,
+        "tb_polarity_mean": -0.30833333333333335,
+        "prop_pos": 0.25,
+        "prop_neg": 0.5,
+        "prop_neu": 0.25
+      },
+      "overall_sentiment": {
+        "label": "Negative",
+        "pos": 0.25,
+        "neg": 0.5,
+        "neu": 0.25,
+        "vader_compound_mean": -0.12822499999999998,
+        "tb_polarity_mean": -0.30833333333333335
+      },
+      "id": 2,
+      "timestamp": "2026-01-08 13:13:47"
+    },
+    {
+      "input_text": "Hello. Good morning. How's the weather? Can you hear me okay? Sometimes I have trouble sleeping and I worry about things. I get a bit anxious in crowded places but I manage okay. I've been having some stressful dreams lately. Work has been challenging but I'm trying to stay positive. I think talking about things helps me feel better.",
+      "prediction": "No PTSD",
+      "probability": "0.197",
+      "model_name": "Super Learner",
+      "features": {
+        "utt_count": 4.0,
+        "utt_len_mean": 11.0,
+        "utt_len_std": 1.5811388300841898,
+        "vader_compound_mean": 0.36672499999999997,
+        "tb_polarity_mean": 0.17215909090909093,
+        "prop_pos": 0.75,
+        "prop_neg": 0.25,
+        "prop_neu": 0.0
+      },
+      "overall_sentiment": {
+        "label": "Positive",
+        "pos": 0.75,
+        "neg": 0.25,
+        "neu": 0.0,
+        "vader_compound_mean": 0.36672499999999997,
+        "tb_polarity_mean": 0.17215909090909093
+      },
+      "id": 3,
+      "timestamp": "2026-01-09 09:45:17"
+    }
+  ]
+}
